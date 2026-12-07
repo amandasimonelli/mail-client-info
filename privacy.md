@@ -1,4 +1,4 @@
-# Mailificent — Privacy Policy
+# Mailificent (Working Title) — Privacy Policy
 
 **Effective date: December 7, 2026**
 
