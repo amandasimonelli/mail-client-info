@@ -58,6 +58,6 @@ This privacy policy reflects the application's current functionality and will be
 
 Privacy-related inquiries may be directed to:
 
-[SUPPORT EMAIL]
+asuniverseecosystems@gmail.com
 
 [Return to homepage](index.html)
